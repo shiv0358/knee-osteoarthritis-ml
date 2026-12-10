@@ -1,0 +1,23 @@
+# Original OAI dataset
+dataset/
+
+# Evaluation data
+models/evaluation_test_data.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# macOS files
+.DS_Store
+
+# Temporary files
+*.log
